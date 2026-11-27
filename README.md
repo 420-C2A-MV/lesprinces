@@ -2,7 +2,7 @@
 
 ## Présentation du site Web
 Trend Kicks est un site Web pour une boutique de vente de chaussure en tendance chez les consommateurs. On offre ce projet pour offrir une expérience en ligne.
-
+## Objectif du site et Public cible
 ## Organisation visuelle
 - Couleurs du site: le noir, le rouge et le blanc.
 - Images de chaussures
@@ -12,6 +12,7 @@ Trend Kicks est un site Web pour une boutique de vente de chaussure en tendance 
 Notre maquette contient deux pages
 - Accueil
 - Catalogue
+
 ## Ressources
 - ChatGPT : Pour le codage en HTML.
 - Figma : Pour faire la maquette du site.
