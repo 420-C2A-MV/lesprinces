@@ -13,7 +13,8 @@ Notre maquette contient deux pages
 - Accueil
 - Catalogue
 ## Ressources
-- ChatGPT : Pour le codage en HTML
-- Figma : Pour faire la maquette du site
-- GitHub : Organiser le travail et faire la répartition des tâches
+- ChatGPT : Pour le codage en HTML.
+- Figma : Pour faire la maquette du site.
+- GitHub : Organiser le travail et faire la répartition des tâches.
+- Remove.bg : Pour rendre le fond transparent.
 
