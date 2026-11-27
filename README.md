@@ -9,7 +9,9 @@ Trend Kicks est un site Web pour une boutique de vente de chaussure en tendance 
 - Logo
 
 ## Maquette Figma
-
+Notre maquette contient deux pages
+- Accueil
+- Catalogue
 ## Ressources
 - ChatGPT
 - Figma
