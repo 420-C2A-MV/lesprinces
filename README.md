@@ -13,7 +13,7 @@ Notre maquette contient deux pages
 - Accueil
 - Catalogue
 ## Ressources
-- ChatGPT
-- Figma
-- GitHub
-- Google Gemini
+- ChatGPT : Pour le codage en HTML
+- Figma : Pour faire la maquette du site
+- GitHub : Organiser le travail et faire la répartition des tâches
+
