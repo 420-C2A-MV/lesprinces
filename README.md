@@ -23,3 +23,4 @@ Notre maquette contient deux pages
 - GitHub : Organiser le travail et faire la répartition des tâches.
 - Remove.bg : Pour rendre le fond transparent.
 
+https://420-c2a-mv.github.io/lesprinces/
